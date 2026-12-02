@@ -2,10 +2,10 @@
 
 I build open-source tools that let AI agents do real work on your own machine, and let you undo it when they get it wrong.
 
-- **Rollback first** — every agent action goes into a write-ahead action ledger with checkpoints, so broken changes can be rolled back.
-- **Small context, many tools** — three meta-tools (discover, execute, run a local script) instead of loading hundreds of tool schemas.
-- **Real apps** — files, Git, terminals, browsers, Blender, Unity, ComfyUI and Windows UI Automation, limited to the workspaces you authorize.
-- **Any AI, local or web** — MCP clients such as Claude Code, Codex, OpenCode and Cursor connect locally; ChatGPT through OpenAI's MCP tunnel; web AIs through a browser extension.
+- Every agent action goes into an action ledger with checkpoints, so broken changes can be rolled back.
+- Three meta-tools (discover, execute, run a local script) instead of loading hundreds of tool schemas into context.
+- Files, Git, terminals, browsers, Blender, Unity and ComfyUI, limited to the workspaces you authorize. Windows UI Automation is Windows-only.
+- MCP clients such as Claude Code, Codex, OpenCode and Cursor connect locally; ChatGPT connects through OpenAI's MCP tunnel; web AIs connect through a browser extension.
 
 ### Projects
 
@@ -20,7 +20,7 @@ I build open-source tools that let AI agents do real work on your own machine, a
 - **Blog & tutorials:** https://blog.ycu.de5.net/
 - **X / Twitter:** [@yngstein](https://x.com/yngstein)
 - **LINUX DO:** [yang_sunny](https://linux.do/u/yang_sunny/summary)
-- **Support:** [Ko-fi](https://ko-fi.com/ryansun) · [Afdian](https://afdian.com/a/ysunyang4)
-- **Commercial licensing and inquiries:** [ysunyang4@gmail.com](mailto:ysunyang4@gmail.com)
+- **Support:** [Ko-fi](https://ko-fi.com/ryansun)
+- **Commercial licensing:** [ysunyang4@gmail.com](mailto:ysunyang4@gmail.com)
 
 Nexus is AGPL-3.0 with a commercial license available. Bug reports and technical feedback are welcome in each repo's issues.
